@@ -1,0 +1,7 @@
+{
+  "id": "muse-bridge",
+  "name": "Muse Bridge",
+  "description": "Forwards inbound WeChat messages to Muse (queue file + wake hook) instead of the OpenClaw model.",
+  "activation": { "onStartup": true },
+  "configSchema": { "type": "object", "additionalProperties": false }
+}
